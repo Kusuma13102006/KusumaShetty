@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Bank Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Blood Bank Management System</h1>
+</header>
+<main>
+<form id="donorForm">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required>
+
+<label for="bloodType">Blood Type:</label>
+<input type="text" id="bloodType" name="bloodType" required>
+
+<button type="submit">Register</button>
+</form>
+
+<h2>Search Donors</h2>
+<input type="text" id="searchBar" placeholder="Search by Blood Group">
+<ul id="donorList"></ul>
+</main>
+<footer>
+<p>© 2024 Blood Bank Management System</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
